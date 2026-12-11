@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Курс рекрутёра — Portus Libera</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar" aria-label="Навигация по курсу">
+      <div class="sidebar__head">
+        <img class="logo" src="img/logo.png" alt="Флаг Portus Libera">
+        <div class="sidebar__brand">
+          <strong>Portus Libera</strong>
+          <span>Курс рекрутера</span>
+        </div>
+        <button class="icon-btn icon-btn--light mobile-only" id="closeMenu" aria-label="Закрыть меню">✕</button>
+      </div>
+      <nav class="sidebar__nav" id="nav"></nav>
+      <div class="sidebar__foot">
+        <div class="progress-row"><span>Прогресс</span><span id="progressText">0/0</span></div>
+        <div class="progress progress--dark"><div class="progress__bar" id="progressBarSide"></div></div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-only" id="openMenu" aria-label="Открыть меню" aria-expanded="false">☰</button>
+        <div class="topbar__title">Portus Libera — Курс рекрутера</div>
+        <div class="topbar__progress">
+          <span id="progressLabel"></span>
+          <div class="progress"><div class="progress__bar" id="progressBarTop"></div></div>
+        </div>
+      </header>
+      <main class="content" id="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="modal__head">
+        <p class="modal__group" id="modalGroup"></p>
+        <h2 id="modalTitle"></h2>
+        <button class="modal__close" data-close aria-label="Закрыть">✕</button>
+      </header>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
