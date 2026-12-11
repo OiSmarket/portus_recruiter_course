@@ -120,7 +120,7 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 
 /* ===== Главная ===== */
 .hero { text-align: center; padding: 64px 0 40px; }
-.hero .logo { width: 128px; margin-bottom: 32px; border-radius: 14px; box-shadow: 0 12px 30px -10px hsl(227 45% 28% / .35); animation: float 6s ease-in-out infinite; }
+.hero .logo { width: 128px; margin-bottom: 32px; border-radius: 14px; animation: float 6s ease-in-out infinite; }
 .hero h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin-bottom: 16px; }
 .hero .brand { font-size: 18px; font-weight: 600; color: var(--accent); margin: 0 0 12px; }
 .hero p.lead { max-width: 520px; margin: 0 auto 40px; color: hsl(227 45% 28% / .72); }
