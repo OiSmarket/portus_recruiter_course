@@ -97,7 +97,7 @@
       ['✉️', 'Шаблоны и скрипты', 'Готовые шаблоны писем и инструкции']
     ];
     return '<div class="container"><section class="hero stagger">' +
-      '<div><img class="logo" src="PL logo site 02.png" alt="Флаг Portus Libera"></div>' +
+      '<div><img class="logo" src="img/PL logo site 02.png" alt="Флаг Portus Libera"></div>' +
       '<h1>Добро пожаловать в курс рекрутера</h1>' +
       '<p class="brand">Portus Libera</p>' +
       '<p class="lead">Пошаговое руководство для рекрутера полного цикла: от получения вакансии до сопровождения работника на проекте. Всё, что нужно для уверенной работы в международной компании судоремонта и судостроения.</p>' +
